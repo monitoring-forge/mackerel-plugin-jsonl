@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.16](https://github.com/monitoring-forge/mackerel-plugin-jsonl/compare/v0.0.15...v0.0.16) - 2026-11-30
+
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/95
+
 ## [v0.0.15](https://github.com/monitoring-forge/mackerel-plugin-jsonl/compare/v0.0.14...v0.0.15) - 2026-11-19
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/77
