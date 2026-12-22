@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.0.16](https://github.com/monitoring-forge/mackerel-plugin-jsonl/compare/v0.0.15...v0.0.16) - 2026-12-22
+
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/95
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/97
+- go: bump golang.org/x/sys from 0.50.0 to 0.51.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/98
+- go: bump github.com/buger/jsonparser from 1.6.1 to 1.7.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/99
+
 ## [v0.0.15](https://github.com/monitoring-forge/mackerel-plugin-jsonl/compare/v0.0.14...v0.0.15) - 2026-11-19
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/77
