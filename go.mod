@@ -3,7 +3,7 @@ module github.com/monitoring-forge/mackerel-plugin-jsonl
 go 1.27.0
 
 require (
-	github.com/buger/jsonparser v1.6.1
+	github.com/buger/jsonparser v1.7.0
 	github.com/go-andiamo/splitter v1.2.5
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/mackerelio/golib v1.2.2
