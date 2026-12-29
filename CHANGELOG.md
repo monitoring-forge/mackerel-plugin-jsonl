@@ -1,5 +1,17 @@
 # Changelog
 
+## [v0.0.16](https://github.com/monitoring-forge/mackerel-plugin-jsonl/compare/v0.0.15...v0.0.16) - 2026-12-29
+
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/95
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/97
+- go: bump golang.org/x/sys from 0.50.0 to 0.51.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/98
+- go: bump github.com/buger/jsonparser from 1.6.1 to 1.7.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/99
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/100
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/101
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/102
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/103
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/104
+
 ## [v0.0.15](https://github.com/monitoring-forge/mackerel-plugin-jsonl/compare/v0.0.14...v0.0.15) - 2026-11-19
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-jsonl/pull/77
